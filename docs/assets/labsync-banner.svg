@@ -1,0 +1,44 @@
+<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="360" rx="28" fill="#0B1020"/>
+  <rect x="24" y="24" width="1352" height="312" rx="22" fill="#0F1629" stroke="#243248" stroke-width="2"/>
+
+  <!-- terminal window chrome -->
+  <circle cx="60" cy="60" r="7" fill="#FB7185"/>
+  <circle cx="84" cy="60" r="7" fill="#FBBF24"/>
+  <circle cx="108" cy="60" r="7" fill="#34D399"/>
+  <text x="132" y="66" fill="#5B6B82" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15">labsync — Session Rail · Activity · Inspector · Command palette</text>
+
+  <!-- ambient flow lines -->
+  <path d="M70 250C200 150 300 210 420 150C560 80 680 150 800 120C940 86 1060 150 1180 132C1250 122 1300 150 1330 200" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M70 268C200 196 300 234 430 188C560 142 690 178 800 168C940 156 1060 196 1180 176C1252 164 1304 188 1330 224" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- pipeline pills: doctor -> prepare -> status -> smoke -> attach -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700">
+    <rect x="98"  y="104" width="150" height="56" rx="14" fill="#11241F" stroke="#34D399"/>
+    <text x="173" y="139" text-anchor="middle" fill="#A7F3D0">doctor</text>
+
+    <rect x="318" y="104" width="150" height="56" rx="14" fill="#0E2233" stroke="#22D3EE"/>
+    <text x="393" y="139" text-anchor="middle" fill="#A5F0FB">prepare</text>
+
+    <rect x="538" y="104" width="150" height="56" rx="14" fill="#0E1B33" stroke="#60A5FA"/>
+    <text x="613" y="139" text-anchor="middle" fill="#BFD7FF">status</text>
+
+    <rect x="758" y="104" width="150" height="56" rx="14" fill="#231B33" stroke="#A78BFA"/>
+    <text x="833" y="139" text-anchor="middle" fill="#DDD0FF">smoke</text>
+
+    <rect x="978" y="104" width="160" height="56" rx="14" fill="#2A2113" stroke="#FBBF24"/>
+    <text x="1058" y="139" text-anchor="middle" fill="#FCE5A6">attach</text>
+  </g>
+
+  <g stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M252 132H312" stroke="#5EE6C2"/><path d="M300 122L316 132L300 142" stroke="#5EE6C2"/>
+    <path d="M472 132H532" stroke="#56D6EE"/><path d="M520 122L536 132L520 142" stroke="#56D6EE"/>
+    <path d="M692 132H752" stroke="#8FBcff"/><path d="M740 122L756 132L740 142" stroke="#8FBCFF"/>
+    <path d="M912 132H972" stroke="#C0AEFF"/><path d="M960 122L976 132L960 142" stroke="#C0AEFF"/>
+  </g>
+
+  <!-- title + prompt -->
+  <text x="700" y="250" text-anchor="middle" fill="#F8FAFC" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="800">labsync</text>
+  <text x="700" y="294" text-anchor="middle" fill="#AFC0D4" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="21">Windows → SSH 원격 랩 · 코드 sync · tmux · conda · Codex · Telegram</text>
+  <text x="700" y="324" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16">/doctor  ·  /prepare  ·  /attach  ·  /telegram status</text>
+</svg>

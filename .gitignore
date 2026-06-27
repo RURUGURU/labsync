@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Compiled config artifacts (vitest reads the .ts directly)
+vitest.config.js
+vitest.config.js.map
+
+# Runtime logs & temp state
+*.log
+.doctor.out.txt
+.doctor.err.txt
+.telegram-serve.out.txt
+.telegram-serve.err.txt
+.tmp-app-home/
+
+# Regenerable raw TUI capture frames (committed output is the rendered .svg)
+docs/assets/captures/
+
+# Example run artifacts
+examples/cnn-smoke/checkpoints/
+examples/cnn-smoke/runs/
+examples/cnn-smoke/data/
+examples/cnn-smoke/metrics.json

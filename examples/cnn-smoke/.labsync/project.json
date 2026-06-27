@@ -1,0 +1,43 @@
+{
+  "project": "cnn-smoke",
+  "targets": {
+    "gpu": {
+      "host": "gpu-lab",
+      "remotePath": "~/projects/cnn-smoke",
+      "condaEnv": "cnn-smoke"
+    },
+    "home": {
+      "host": "home-lab",
+      "remotePath": "~/projects/cnn-smoke",
+      "condaEnv": "cnn-smoke"
+    }
+  },
+  "sync": {
+    "engine": "scp-tar",
+    "exclude": [
+      ".venv",
+      "__pycache__",
+      "data"
+    ],
+    "pullPaths": [
+      "metrics.json",
+      "checkpoints",
+      "runs"
+    ],
+    "pushBefore": [
+      "prepare",
+      "smoke",
+      "run",
+      "codexRun"
+    ]
+  },
+  "commands": {
+    "bootstrap": "python -m pip install --upgrade pip && pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision && pip install tensorboard",
+    "smoke": "python train.py --epochs 1 --batch-size 64 --train-subset 5000 --val-subset 1000 --device cpu",
+    "tensorboard": "tensorboard --logdir runs --port 1455 --bind_all",
+    "train": "python train.py"
+  },
+  "codex": {
+    "cwd": "."
+  }
+}
